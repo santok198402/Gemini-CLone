@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+.sidebar {
+    min-height: 100vh;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #f0f4f9;
+    padding: 10px;
+}
+
+p {
+    margin: 0px;
+}
+
+.sidebar .new-chat {
+    display: inline-flex;
+    /* keeps + and text aligned */
+    align-items: center;
+    /* vertical center */
+    gap: 5px;
+    /* space between + and text */
+    padding: 6px 12px;
+    /* smaller padding */
+    font-size: 14px;
+    /* reduce text size */
+    border-radius: 50px;
+    /* keep rounded style */
+    background: #dddedf;
+    /* light background */
+    border: 1px solid #ccc;
+    /* optional border */
+    cursor: pointer;
+    /* transform: scale(0.9); */
+    margin-top: 20px;
+    color: rgb(51, 49, 49);
+}
+
+.recent {
+    margin-top: 20px;
+}
+
+.sidebar .recent-entry {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    gap: 5px;
+    padding:5px;
+}
+
+.hover-effect:hover {
+    
+    /* padding: 5px; */
+    display: flex;
+    align-items: center;
+    background: #dddedf;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.menu-bar {
+    cursor: pointer;
+}
+
+.bottom-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.bottom {
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    gap: 5px;
+    padding: 5px;
+    width: fit-content;
+}

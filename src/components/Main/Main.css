@@ -1,0 +1,106 @@
+.main {
+    min-height: 100vh;
+    margin: 0px;
+    flex: 1;
+    position: relative;
+}
+
+.main .nav {
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    color: #585858;
+}
+
+.main .nav img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.main .nav p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.main .main-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.main .greet {
+    margin: 20px 0px;
+    font-size: 40px;
+    color: #c4c7c5;
+    font-weight: 700;
+    padding: 10px;
+}
+
+.main .greet span {
+    background: linear-gradient(16deg, #4b90ff, #ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.main .main-container .cards{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.main .card {
+    height: 170px;
+    background-color: #f0f4f9;
+    margin: 10px;
+    padding: 10px;
+    position:relative;
+     cursor: pointer;
+     border-radius: 20px;
+}
+.main .card:hover{
+    background-color: #e6edf5; /* Keep same background */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Add shadow */
+}
+.main .card .icon{
+font-size: 20px;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    padding: 10px;
+    width: auto;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.main .searchbar-content{
+    position: absolute;
+    bottom: 10px;
+    min-width: 900px;
+    margin: auto;
+}
+.main .searchbar-content .search-bar{
+    background-color: #f0f4f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 30px;
+}
+.main .searchbar-content .search-bar input{
+  outline: none; /* Removes the default outline */
+ /* border: 2px solid #007bff; /* Adds a custom border */
+ width: 100%;
+  background-color: #f0f4f9;
+  border: 0px;
+}
+.main .searchbar-content .search-bar .icon{
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+input[type="file"] {
+      display: none; /* hide default file input */
+    }
